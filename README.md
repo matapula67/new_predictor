@@ -1,1 +1,2 @@
-# new_predictor
+# diabets-predictor
+diabets predictor

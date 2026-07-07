@@ -1,0 +1,12 @@
+version: "3.8"
+services:
+  diabetes-app:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - SECRET_KEY=diabetes_ai_secret_2026_change_in_production
+    volumes:
+      - ./database:/app/database   # persist SQLite database
+      - ./models:/app/models       # persist trained model
+    restart: unless-stopped
